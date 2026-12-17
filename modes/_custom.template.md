@@ -77,6 +77,19 @@ When a mode surfaces an intermediary asking for status specifics, point me at {y
 
 (none yet -- add yours above)
 
+## AI-use disclosure (optional)
+
+<!-- Enable this in config/profile.yml with ai_disclosure.enabled: true.
+     Leave ai_disclosure.wording blank for the standard wording, or put your
+     own wording there. Use the note only if these statements are true for you:
+
+     I use AI to search for and evaluate postings and to tailor applications.
+     I ground the material in my actual experience, review every application
+     before submitting it, and stand behind what I send. I apply selectively
+     to roles that match my experience and interests.
+
+     If you link career-ops, describe it as the open-source tool you use. -->
+
 ## Off-Limits
 
 <!-- Things the agent must never do for you. Examples:
